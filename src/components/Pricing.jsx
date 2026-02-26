@@ -21,7 +21,7 @@ export const Pricing = () => {
         <span className="text-teal-600 font-semibold tracking-widest uppercase text-sm">Transparent Care</span>
         <h1 className="text-5xl font-extrabold tracking-tight mt-2 mb-4">
           <span className="text-slate-900">Health </span>
-          <span className="text-blue-600">Coverage Plans</span>
+          <span className="text-[#1ca836]">Coverage Plans</span>
         </h1>
         <p className="text-slate-500 max-w-2xl mx-auto text-lg">
           Flexible healthcare solutions designed for individuals and families. Get access to top-rated specialists and 24/7 virtual care.
@@ -78,7 +78,7 @@ export const Pricing = () => {
         </div>
 
         {/* Premium Family Plan (Highlighted) */}
-        <div className="relative bg-gradient-to-b from-blue-600 to-blue-800 rounded-[2.5rem] p-1 shadow-2xl transform lg:-translate-y-4 flex flex-col h-full group">
+        <div className="relative bg-[#1ca836] rounded-[2.5rem] p-1 shadow-2xl transform lg:-translate-y-4 flex flex-col h-full group">
           <div className="text-center text-white text-[10px] font-black uppercase tracking-[0.2em] py-3">
              Recommended for Families
           </div>
@@ -104,7 +104,7 @@ export const Pricing = () => {
               <li className="flex items-center text-slate-600 text-sm"><MedicalCheckIcon isPrimary /> Dental & Vision Coverage</li>
             </ul>
             <div className="mt-auto">
-              <button className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-2xl shadow-lg shadow-blue-200 transition-all">
+              <button className="w-full bg-[#1ca836] text-white font-bold py-4 rounded-2xl shadow-lg shadow-blue-200 transition-all">
                 Activate Family Plan
               </button>
             </div>

@@ -1,6 +1,9 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
 body {
   margin: 0;
+  font-family: 'Red Hat Display', sans-serif !important;
 }
 
 .header,
@@ -14,4 +17,8 @@ body {
 .main-content {
   min-height: 80vh;
   padding: 20px;
+}
+h1, h2, h3, h4, h5, h6,
+p,span,button,a {
+  font-family: 'Red Hat Display', sans-serif !important;
 }

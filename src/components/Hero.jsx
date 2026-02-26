@@ -66,7 +66,7 @@ const Hero = () => {
           <p className="text-lg text-gray-200 mb-8">
             {slides[currentIndex].text}
           </p>
-          <button className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded font-medium transition">
+          <button className="bg-[#1ca836] text-white px-8 py-3 rounded font-medium transition">
             Get Started
           </button>
         </div>
